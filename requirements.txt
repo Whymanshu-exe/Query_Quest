@@ -109,6 +109,7 @@ html5lib @ file:///Users/ktietz/demo/mc3/conda-bld/html5lib_1629144453894/work
 httpcore @ file:///croot/httpcore_1748526048470/work
 httpcore2==2.18.1
 httpx @ file:///home/task_176044729083783/conda-bld/httpx_1760447344657/work
+httpx-sse==0.4.3
 httpx2==2.18.1
 hvplot @ file:///home/task_175699247253274/conda-bld/hvplot_1756992703911/work
 hyperlink @ file:///tmp/build/80754af9/hyperlink_1610130746837/work
@@ -160,9 +161,12 @@ jupyterlab_widgets @ file:///croot/jupyterlab_widgets_1752066547979/work
 keyring @ file:///home/task_176363713576885/conda-bld/keyring_1763637184857/work
 kiwisolver @ file:///home/task_176415904289632/conda-bld/kiwisolver_1764159297891/work
 langchain==1.7.0
+langchain-classic==1.1.0
+langchain-community==0.4.2
 langchain-core==1.9.5
 langchain-google-genai==4.6.0
 langchain-protocol==0.0.22
+langchain-text-splitters==1.2.0
 langgraph==1.3.4
 langgraph-checkpoint==4.4.1
 langgraph-prebuilt==1.1.3
