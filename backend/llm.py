@@ -13,9 +13,10 @@ llm = ChatGoogleGenerativeAI(
  #build the lanchain pipeline
 chain = contextiq_prompt | llm | StrOutputParser()
 
-def get_response(question):
+def get_response(question,language):
     response = chain.invoke({
-        "question": question
+        "question": question,
+        "language": language
         })
 
     return response

@@ -1,4 +1,4 @@
-from backend.llm import get_response
+from backend.llm import chain
 
 
 def main():
@@ -12,10 +12,14 @@ def main():
             print("Goodbye!!")
             break
 
-        answer = get_response(question)
-        print("\nQuery Quest:",answer)
+        language = input("choose language:")
 
+        print("\nQuery Quest: ",end="",flush=True)
 
+        for chunk in chain.stream({"question":question, "language": language}):
+            print(chunk,end="",flush=True)
+
+        print()
 
 if __name__ == "__main__":
     main()
